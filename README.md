@@ -112,6 +112,10 @@ python3 scripts/generate_kudos_image.py \
 
 The skill can read/write a shared, append-only archive of past kudos in a git repo of your choice. Set `repo_url` in `scripts/wiki_config.json` to **any git repo you control**, and the skill will `read` it before brainstorming and `append` to it after each kudos. It degrades gracefully (skips silently) when unconfigured or unreachable. **Never put an API key in that repo.**
 
+## Use it from other agents (MCP)
+
+Not on Claude Code? The same capability is exposed as an **MCP server** in [`mcp/`](mcp/), so any MCP-capable agent — **Kiro, Amazon Q Developer, Cursor, Claude Code** — can read the wiki, generate a kudos, and append it. One wrapper, every host. See [`mcp/README.md`](mcp/README.md) to register it.
+
 ## Notes
 
 The Jeff Bezos image is parody of a public figure. Keep kudos celebratory and good-natured — see the guardrails in `SKILL.md`.
