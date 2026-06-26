@@ -1,0 +1,7 @@
+{
+  "_README": "Shared-memory config for the heroic-kudos skill. Set repo_url ONCE to any git repo you control and commit it, so every user of the skill points at the same shared wiki. You can also override at runtime with the env vars KUDOS_WIKI_REPO and KUDOS_WIKI_LOCAL_DIR.",
+  "repo_url": "",
+  "branch": "mainline",
+  "local_dir": "~/.cache/heroic-kudos/wiki",
+  "entries_subdir": "entries"
+}
